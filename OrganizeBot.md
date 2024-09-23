@@ -16,4 +16,5 @@ Sensor de línea / Automatización / Sensores de proximidad / RFID / Movilidad d
 
 Este fue el póster presentado en Ingenia Futuro por la Universidad Nacional
 
-[organizebot poster.pdf](https://github.com/user-attachments/files/17105131/organizebot.poster.pdf)
+![organizebot poster_page-0001](https://github.com/user-attachments/assets/cdde8393-71d7-43d6-940e-fabd85adb1e4)
+
