@@ -18,3 +18,5 @@ Este fue el póster presentado en Ingenia Futuro por la Universidad Nacional
 
 ![organizebot poster_page-0001](https://github.com/user-attachments/assets/cdde8393-71d7-43d6-940e-fabd85adb1e4)
 
+# **Imagen tipo banner**
+# **Video**
