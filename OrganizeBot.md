@@ -11,3 +11,9 @@ Este proyecto presenta un seguidor de línea especializado en la movilidad efici
 # **Palabras clave**
 
 Sensor de línea / Automatización / Sensores de proximidad / RFID / Movilidad de objetos / Logística / Optimización / Eficiencia / Innovación / Reducción de costos
+
+# **Poster**
+
+Este fue el póster presentado en Ingenia Futuro por la Universidad Nacional
+
+[organizebot poster.pdf](https://github.com/user-attachments/files/17105131/organizebot.poster.pdf)
