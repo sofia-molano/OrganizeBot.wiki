@@ -1,4 +1,0 @@
-# **Problemática**
-# **Objetivos**
-# **Alcance**
-# **Cronograma**
